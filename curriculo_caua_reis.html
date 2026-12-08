@@ -10,9 +10,7 @@
   <style>
     :root {
       --primary: #0f172a;
-      --primary-light: #1e293b;
       --accent: #2563eb;
-      --accent-dark: #1d4ed8;
       --text: #334155;
       --text-dark: #0f172a;
       --text-muted: #64748b;
@@ -20,101 +18,62 @@
       --bg: #ffffff;
       --tag-bg: #f1f5f9;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: #f8fafc;
       color: var(--text);
-      line-height: 1.35;
-      font-size: 11.2px;
+      line-height: 1.32;
+      font-size: 10.8px;
       -webkit-font-smoothing: antialiased;
-      padding: 16px;
+      padding: 14px;
     }
-
     .page-container {
       max-width: 860px;
       margin: 0 auto;
       background: var(--bg);
-      padding: 28px 36px;
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+      padding: 24px 32px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
       border-radius: 8px;
     }
-
-    /* Header */
     header {
       border-bottom: 2px solid var(--primary);
-      padding-bottom: 9px;
-      margin-bottom: 11px;
+      padding-bottom: 8px;
+      margin-bottom: 9.5px;
     }
-
     h1.name {
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 800;
       color: var(--primary);
       letter-spacing: -0.02em;
       text-transform: uppercase;
       margin-bottom: 2px;
     }
-
     .title-role {
-      font-size: 12.2px;
+      font-size: 11.8px;
       font-weight: 600;
       color: var(--accent);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       display: flex;
       align-items: center;
       gap: 6px;
       flex-wrap: wrap;
     }
-
-    .title-role span.dot {
-      color: var(--text-muted);
-      font-size: 10px;
-    }
-
+    .title-role span.dot { color: var(--text-muted); font-size: 10px; }
     .contact-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 14px;
-      font-size: 10.9px;
+      gap: 5px 13px;
+      font-size: 10.5px;
       color: var(--text-muted);
     }
-
-    .contact-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .contact-item a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.15s;
-    }
-
-    .contact-item a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    /* Section */
-    section {
-      margin-bottom: 11px;
-    }
-
-    section:last-child {
-      margin-bottom: 0;
-    }
-
+    .contact-item { display: inline-flex; align-items: center; gap: 4px; }
+    .contact-item a { color: var(--text-muted); text-decoration: none; font-weight: 500; }
+    .contact-item a:hover { color: var(--accent); text-decoration: underline; }
+    section { margin-bottom: 9.5px; }
+    section:last-child { margin-bottom: 0; }
     .section-title {
-      font-size: 11px;
+      font-size: 10.6px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -122,62 +81,24 @@
       display: flex;
       align-items: center;
       gap: 8px;
-      margin-bottom: 6px;
+      margin-bottom: 5.5px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 2px;
       page-break-after: avoid;
       break-after: avoid;
     }
-
-    .section-title::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-
-    p.summary {
-      color: var(--text);
-      font-size: 11px;
-      line-height: 1.38;
-      text-align: justify;
-    }
-
-    /* Skills Grid */
-    .skills-block {
-      display: flex;
-      flex-direction: column;
-      gap: 3.5px;
-      font-size: 10.8px;
-    }
-
-    .skill-row {
-      display: flex;
-      gap: 8px;
-      line-height: 1.33;
-    }
-
-    .skill-label {
-      font-weight: 700;
-      color: var(--text-dark);
-      min-width: 175px;
-      flex-shrink: 0;
-    }
-
-    .skill-val {
-      color: var(--text);
-    }
-
-    /* Experience & Projects */
+    .section-title::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    p.summary { color: var(--text); font-size: 10.65px; line-height: 1.35; text-align: justify; }
+    .skills-block { display: flex; flex-direction: column; gap: 3px; font-size: 10.5px; }
+    .skill-row { display: flex; gap: 8px; line-height: 1.3; }
+    .skill-label { font-weight: 700; color: var(--text-dark); min-width: 175px; flex-shrink: 0; }
+    .skill-val { color: var(--text); }
     .item-block {
-      margin-bottom: 9px;
+      margin-bottom: 8px;
       page-break-inside: avoid;
+      break-inside: avoid;
     }
-
-    .item-block:last-child {
-      margin-bottom: 0;
-    }
-
+    .item-block:last-child { margin-bottom: 0; }
     .item-header {
       display: flex;
       justify-content: space-between;
@@ -185,130 +106,60 @@
       gap: 8px;
       margin-bottom: 1.5px;
     }
-
-    .item-title {
-      font-size: 11.9px;
-      font-weight: 700;
-      color: var(--text-dark);
-    }
-
-    .item-title a {
-      color: var(--text-dark);
-      text-decoration: none;
-    }
-
-    .item-title a:hover {
-      color: var(--accent);
-    }
-
+    .item-title { font-size: 11.5px; font-weight: 700; color: var(--text-dark); }
+    .item-title a { color: var(--text-dark); text-decoration: none; }
     .item-badge {
       display: inline-block;
-      font-size: 9.6px;
+      font-size: 9.2px;
       font-weight: 600;
       color: var(--accent);
       background-color: #eff6ff;
       border: 1px solid #dbeafe;
-      padding: 0.5px 5.5px;
+      padding: 0.5px 5px;
       border-radius: 4px;
       margin-left: 5px;
       vertical-align: middle;
     }
-
     .item-badge-space {
       color: #0369a1;
       background-color: #e0f2fe;
       border-color: #bae6fd;
     }
-
-    .item-date {
-      font-size: 10.3px;
-      font-weight: 500;
-      color: var(--text-muted);
-      flex-shrink: 0;
-      white-space: nowrap;
-    }
-
-    .item-subtitle {
-      font-size: 10.7px;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-bottom: 3px;
-    }
-
-    .item-subtitle a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    ul.item-bullets {
-      list-style-type: none;
-      padding-left: 0;
-    }
-
+    .item-date { font-size: 10px; font-weight: 500; color: var(--text-muted); flex-shrink: 0; white-space: nowrap; }
+    .item-subtitle { font-size: 10.4px; font-weight: 600; color: var(--text-muted); margin-bottom: 2.5px; }
+    .item-subtitle a { color: var(--accent); text-decoration: none; }
+    ul.item-bullets { list-style-type: none; padding-left: 0; }
     ul.item-bullets li {
       position: relative;
-      padding-left: 12px;
-      margin-bottom: 2.2px;
-      font-size: 10.75px;
+      padding-left: 11px;
+      margin-bottom: 2px;
+      font-size: 10.45px;
       color: var(--text);
-      line-height: 1.33;
+      line-height: 1.31;
       text-align: justify;
     }
-
-    ul.item-bullets li:last-child {
-      margin-bottom: 0;
-    }
-
-    ul.item-bullets li::before {
-      content: "•";
-      position: absolute;
-      left: 2px;
-      color: var(--accent);
-      font-weight: bold;
-    }
-
-    ul.item-bullets li strong {
-      color: var(--text-dark);
-      font-weight: 600;
-    }
-
+    ul.item-bullets li:last-child { margin-bottom: 0; }
+    ul.item-bullets li::before { content: "•"; position: absolute; left: 2px; color: var(--accent); font-weight: bold; }
+    ul.item-bullets li strong { color: var(--text-dark); font-weight: 600; }
     code {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 9.7px;
+      font-size: 9.3px;
       background-color: var(--tag-bg);
       border: 1px solid var(--border);
-      padding: 0.5px 3.5px;
+      padding: 0.5px 3px;
       border-radius: 3px;
       color: #0f172a;
     }
-
     @media print {
-      body {
-        background-color: #ffffff;
-        padding: 0;
-      }
-      .page-container {
-        padding: 0;
-        box-shadow: none;
-        max-width: 100%;
-      }
-      .no-print {
-        display: none !important;
-      }
-      .item-block {
-        page-break-inside: avoid;
-      }
-      @page {
-        margin: 9mm 11mm;
-        size: A4 portrait;
-      }
+      body { background-color: #ffffff; padding: 0; }
+      .page-container { padding: 0; box-shadow: none; max-width: 100%; }
+      .item-block { page-break-inside: avoid; break-inside: avoid; }
+      @page { margin: 8.5mm 10.5mm; size: A4 portrait; }
     }
   </style>
 </head>
 <body>
-
   <div class="page-container">
-    <!-- Header -->
     <header>
       <h1 class="name">Cauã Felype Caetano Reis</h1>
       <div class="title-role">
@@ -316,7 +167,7 @@
         <span class="dot">•</span>
         <span>Engenheiro de Software &amp; IA</span>
         <span class="dot">•</span>
-        <span>Python / TypeScript / Node.js / Java 21 / C#</span>
+        <span>Python / TypeScript / Node.js / Kotlin / Java 21</span>
       </div>
       <div class="contact-bar">
         <div class="contact-item">📍 Itaguaru / Anápolis, GO — Brasil</div>
@@ -328,72 +179,64 @@
       </div>
     </header>
 
-    <!-- Resumo -->
     <section>
       <div class="section-title">Resumo Profissional</div>
       <p class="summary">
-        Engenheiro de Software e Desenvolvedor Full-Stack (4º período na UniEVANGÉLICA, aulas noturnas — disponibilidade integral) com histórico comprovado de concepção, arquitetura e entrega ponta a ponta de produtos digitais de alta complexidade em produção. Arquiteto e operador do <strong>SKZ Trading</strong>, plataforma SaaS de arbitragem algorítmica com 11 microserviços assíncronos em Python rodando 24/7 (99,9% uptime, latência &lt; 100ms e liquidação PIX automatizada). Criador do <strong>PersonalAgro ("Zé Agro")</strong> no <strong>NASA Space Apps Challenge</strong>, assistente agronômico multi-agente zero-login no WhatsApp com 10 agentes especialistas, integração às APIs da NASA (POWER/GIBS), validado com 26 usuários reais e sustentado por 925 asserções de teste. Coautor de artigo científico submetido à <strong>IEEE Transactions on Software Engineering</strong> sobre IA Explicável (XAI/SHAP) e arquitetura Multi-Agentes (MAS/MoE) na plataforma mineral <strong>OrenAI</strong>. Ampla versatilidade técnica em <strong>Python (FastAPI, AsyncIO)</strong>, <strong>Node.js (Express)</strong>, <strong>Java 21 (Virtual Threads, Spring Boot 3)</strong>, <strong>C# (.NET)</strong>, frontend/mobile moderno (<strong>React 19, Next.js, React Native, Vue.js, TypeScript</strong>), bancos relacionais (<strong>PostgreSQL/Supabase, MySQL, SQL Server, SQLite, Redis</strong>), engenharia assistida por IA (Coding Agents), Scrum (SFC™), inglês avançado e fundamentos de baixo nível em <strong>C (microkernel x86)</strong>.
+        Engenheiro de Software e Desenvolvedor Full-Stack (4º período na UniEVANGÉLICA, aulas noturnas — disponibilidade integral) com histórico comprovado de concepção, arquitetura e entrega ponta a ponta de sistemas em produção. Arquiteto da plataforma <strong>Bot Trade CS / SKZ Trading</strong>, sistema multi-usuário de trading algorítmico com 12 workers Python assíncronos em produção via PM2, painel React 19 + PHP/MySQL 8, conformidade <strong>LGPD</strong> e suíte de <strong>1.046 testes em <code>pytest</code></strong>. Criador do <strong>PersonalAgro ("Zé Agro")</strong> (contexto <strong>NASA Space Apps Challenge</strong>), assistente agronômico e financeiro multimodal no WhatsApp (áudio com FFmpeg/Whisper/edge-tts, foto e texto) e mapa web interativo, com arquitetura híbrida determinística (17 ferramentas, failover em 8 APIs de LLM e dados ao vivo da NASA/IBGE/Open-Meteo). Autor do <strong>PersonSchool</strong>, plataforma web em produção na Vercel (Next.js 16, 34 rotas de API, 12 tabelas PostgreSQL com RLS e 45 testes Vitest), e do <strong>Bodega do Vidigal</strong>, app POS/KDS/Dashboard offline-first com módulo nativo Android em <strong>Kotlin</strong> (servidor WebSocket embutido), APK EAS em produção e 46 testes Jest. Coautor de artigo científico submetido à <strong>IEEE Transactions on Software Engineering</strong> (<strong>OrenAI</strong>), com sólida base em Java 21 (Spring Boot 3), C (microkernel x86), Scrum (SFC™) e inglês avançado.
       </p>
     </section>
 
-    <!-- Habilidades -->
     <section>
       <div class="section-title">Habilidades Técnicas</div>
       <div class="skills-block">
         <div class="skill-row">
           <span class="skill-label">Linguagens:</span>
-          <span class="skill-val">TypeScript, JavaScript (ESNext), Python 3.11+, Java 21, C#, C, Assembly (x86 GAS), PHP, SQL</span>
+          <span class="skill-val">TypeScript, JavaScript (ESNext), Python 3.11+, Java 21, Kotlin (Módulos Nativos Android), C#, C, Assembly (x86 GAS), PHP, SQL</span>
         </div>
         <div class="skill-row">
           <span class="skill-label">Frontend &amp; Mobile:</span>
-          <span class="skill-val">React 19/18, Next.js (App Router), React Native (Expo SDK 58), Vue.js, Tailwind CSS, Vite, Three.js (WebGL 3D), Capacitor (Android/Play Store), PWA, Recharts, HTML5/CSS3</span>
+          <span class="skill-val">React 19/18, Next.js 16/14 (App Router), React Native 0.88 (Expo SDK 58), Vue.js, Tailwind CSS v4, Vite 8, Leaflet, Three.js (WebGL 3D), Capacitor (Android), KaTeX, Recharts, HTML5/CSS3</span>
         </div>
         <div class="skill-row">
           <span class="skill-label">Backend &amp; Arquitetura:</span>
-          <span class="skill-val">Python (FastAPI, AsyncIO, aiohttp, Pydantic), Node.js (Express), Java 21 (Virtual Threads, Spring Boot 3.3, Spring Security, JPA, AOP), C# / .NET (ASP.NET Core, EF Core, LINQ), PHP, Arquitetura Hexagonal, Microsserviços, Multi-Tenant SaaS (<code>TenantContext</code>), REST APIs, WebSockets em tempo real, Webhooks, Worker Services</span>
+          <span class="skill-val">Python (<code>asyncio</code>, <code>aiohttp</code>, <code>aiomysql</code>, FastAPI), Node.js (ESM, Express 5), Java 21 (Virtual Threads, Spring Boot 3.3, Spring Security, JPA, AOP), C# / .NET, PHP 8, Microsserviços, Workers PM2, Multi-Tenant SaaS (<code>TenantContext</code>), WebSockets (<code>Java-WebSocket</code> / P2P), Webhooks &amp; REST APIs</span>
         </div>
         <div class="skill-row">
           <span class="skill-label">IA, Agentes &amp; Multimídia:</span>
-          <span class="skill-val">Sistemas Multi-Agentes (MAS / MoE), XAI (SHAP), XGBoost/LightGBM, Groq (Llama 3), Google Gemini API, Cerebras, OpenAI / Whisper, Claude Sonnet, TTS / Tradução Fonética, FFmpeg, RAG, Otimização de Contexto/Tokens &amp; Failover Multi-Provedor, Engenharia Assistida por IA (Coding Agents / MCP), WhatsApp Automation (Baileys &amp; Meta Business API), Telegram Bots API</span>
+          <span class="skill-val">Vercel AI SDK v7, Zod (<code>Output.object</code>), Sistemas Multi-Agentes (MAS / MoE), XAI (SHAP), XGBoost/LightGBM, Function Calling &amp; RAG Fatiado, Failover em 8 Provedores LLM (Groq, Gemini, Cerebras, OpenRouter, Mistral, GitHub Models, SambaNova, NVIDIA), Whisper, <code>edge-tts</code> / Tradução Fonética, FFmpeg, Visão Computacional, Meta Business API &amp; Baileys (WhatsApp), Telegram Bots API</span>
         </div>
         <div class="skill-row">
           <span class="skill-label">Bancos de Dados &amp; APIs:</span>
-          <span class="skill-val">PostgreSQL, Supabase, PostGIS, MySQL, SQL Server (T-SQL), SQLite (Local-First / Outbox Pattern), Redis, H2 In-Memory, APIs Geoespaciais &amp; Públicas (NASA POWER, NASA GIBS MODIS/SMAP, Open-Meteo, IBGE SIDRA, CEASA, ANP)</span>
+          <span class="skill-val">PostgreSQL, Supabase (Auth SSR, Row-Level Security, PostGIS), MySQL 8 (Migrations / Cache L2), SQL Server (T-SQL), SQLite (<code>expo-sqlite</code> / Outbox Pattern), Redis, H2 In-Memory, APIs NASA POWER / GIBS WMTS, Open-Meteo (FAO ET0), IBGE SIDRA PAM, CEASA-PR &amp; Mercado Pago</span>
         </div>
         <div class="skill-row">
-          <span class="skill-label">Testes, Cloud &amp; Infra:</span>
-          <span class="skill-val">Testes Automatizados (Jest, Pytest, JUnit — 960+ asserções/testes em projetos), Docker, Docker Compose, Linux/VPS, Nginx, PM2, Vercel, Oracle Cloud, Git/GitHub (GitFlow, Code Review), CI/CD (GitHub Actions), Bash/PowerShell, Redes TCP/IP &amp; Manutenção de Hardware</span>
+          <span class="skill-label">Testes, DevOps &amp; Infra:</span>
+          <span class="skill-val">Testes Automatizados (<code>pytest</code> — 1.046 casos; <code>Vitest</code> — 45 testes; <code>Jest</code> — 46 testes; 5 suítes Node.js no PersonalAgro; JUnit), EAS Build / EAS Update (APK/OTA), Docker, Docker Compose, Linux/VPS, Nginx, PM2, Vercel, Git/GitHub Actions CI/CD, Redes TCP/IP &amp; Hardware</span>
         </div>
         <div class="skill-row">
-          <span class="skill-label">Segurança &amp; Resiliência:</span>
-          <span class="skill-val">Hardening OWASP Top 10, Criptografia Ed25519 / AES, Row-Level Security (RLS), JWT Multi-Tenant, 2FA, Rate Limiting (Bucket4j), Optimistic Locking (<code>@Version</code>), Transações ACID, Prevenção XSS/SQLi</span>
-        </div>
-        <div class="skill-row">
-          <span class="skill-label">Metodologias &amp; Gestão:</span>
-          <span class="skill-val">Scrum (SFC™ Certified), Kanban, Agile, Design Thinking, Clean Code, SOLID, Design Patterns, Modelagem UML</span>
+          <span class="skill-label">Segurança &amp; Conformidade:</span>
+          <span class="skill-val">Fluxos LGPD (termo, consentimento, exportação/exclusão), Hardening OWASP Top 10, Ed25519 (PyNaCl), AES-128-CBC + HMAC-SHA256 (MAC-then-Decrypt), Tokens SHA-256 (<code>timingSafeEqual</code>), 2FA/TOTP, CSRF timing-safe, CSP/HSTS, Rate Limiting &amp; Scanner de Segredos</span>
         </div>
       </div>
     </section>
 
-    <!-- Experiência -->
     <section>
       <div class="section-title">Experiência Profissional</div>
-      
+
       <div class="item-block">
         <div class="item-header">
           <div class="item-title">
-            SKZ Trading (<a href="https://skztrading.com" target="_blank">skztrading.com</a>)
-            <span class="item-badge">Produção 24/7</span>
+            Bot Trade CS / SKZ Trading (<a href="https://skztrading.com" target="_blank">skztrading.com</a>)
+            <span class="item-badge">Produção 24/7 · 1.046 Testes</span>
           </div>
           <div class="item-date">Jul 2026 – Presente</div>
         </div>
-        <div class="item-subtitle">Full-Stack Developer &amp; Arquiteto de Software | Plataforma SaaS de Arbitragem de Ativos Digitais</div>
+        <div class="item-subtitle">Full-Stack Developer &amp; Arquiteto de Software | Motor Autônomo de Trading Algorítmico (CS2 / DMarket API v2)</div>
         <ul class="item-bullets">
-          <li><strong>Arquitetura de Microsserviços:</strong> Arquitetei e implantei 11 microserviços assíncronos em Python (<code>asyncio</code>, <code>aiohttp</code>) orquestrados via PM2 em VPS Linux, automatizando 100% do ciclo de descoberta, precificação e execução com varredura a cada 20 segundos.</li>
-          <li><strong>Motor de Precificação Dinâmica:</strong> Desenvolvi algoritmo proprietário com score de liquidez (0–100 em 4 camadas de análise), aplicando desconto mínimo de 12% na compra, margem líquida alvo de 15% na venda e trava anti-prejuízo que impossibilita alienações abaixo do custo.</li>
-          <li><strong>Pipeline Financeiro &amp; Multi-Tenant:</strong> Modelei banco MySQL e pipeline automatizado de comissionamento sobre o lucro líquido (30%), com liquidação instantânea via webhooks do Mercado Pago (PIX) e bloqueio automático por inadimplência.</li>
-          <li><strong>Painel em Tempo Real &amp; Métricas:</strong> Desenvolvi dashboard executivo em React (Vite) + PHP com autenticação 2FA por QR Code, inventário em tempo real e tracking operacional — somando mais de 200 operações concluídas e 99,9% de uptime mantido.</li>
-          <li><strong>Hardening de Segurança:</strong> Implementei criptografia assimétrica/simétrica local no servidor (Ed25519/AES) alinhada ao OWASP Top 10, eliminando a exposição de chaves privadas em trânsito e assegurando segredo absoluto de credenciais.</li>
+          <li><strong>Arquitetura Assíncrona de Workers:</strong> Desenvolvi 12 serviços concorrentes em Python (<code>asyncio</code>, <code>aiohttp</code>, <code>aiomysql</code>) orquestrados via PM2 em VPS Linux (<code>ecosystem.config.js</code>), com rate limiting por chave de API, assinatura criptográfica Ed25519 (PyNaCl), watchdog de saúde e reconciliação transacional por AssetID.</li>
+          <li><strong>Motor de Precificação, Oráculos &amp; Gestão de Risco:</strong> Implementei execução híbrida (sniping à vista + ordens passivas Buy Targets) com cache L1/L2 (RAM + MySQL), validação fail-closed anti-manipulação (&gt;10% de divergência), score de liquidez 7D, particionamento de saldo contra gasto duplo, otimização dinâmica de taxa (2% vs 10%) e trava anti-prejuízo (breakeven).</li>
+          <li><strong>Aplicação Web, Segurança &amp; LGPD:</strong> Construí SPA em React 19 + Vite 8 integrada a API REST em PHP e MySQL 8 com migrations versionadas, criptografia AES-128-CBC + HMAC-SHA256 (MAC-then-Decrypt), 2FA/TOTP, proteção CSRF timing-safe e fluxos completos de conformidade LGPD (termo, consentimento, exportação e remoção de dados).</li>
+          <li><strong>Qualidade &amp; Testes:</strong> Estruturei suíte automatizada em <code>pytest</code> com <strong>1.046 casos coletados</strong> cobrindo regras de precificação, concorrência, isolamento multi-usuário e cenários adversariais.</li>
         </ul>
       </div>
 
@@ -406,29 +249,58 @@
           <div class="item-date">2023 – Presente</div>
         </div>
         <ul class="item-bullets">
-          <li><strong>Hardware &amp; Sistemas Operacionais:</strong> Realizei diagnóstico, montagem, manutenção preventiva/corretiva de desktops e notebooks, upgrades para SSD/NVMe com migração segura de dados, instalação/otimização de Windows 10/11 e Linux, e remoção de malwares.</li>
-          <li><strong>Redes &amp; Suporte Técnico:</strong> Configurei redes locais TCP/IP, cabeamento RJ45, roteadores, impressoras/periféricos de ponto comercial e prestei suporte técnico presencial/remoto (AnyDesk, RDP) a usuários finais e comércios locais.</li>
+          <li><strong>Hardware, Sistemas &amp; Redes:</strong> Realizei diagnóstico e manutenção preventiva/corretiva de computadores, upgrades SSD/NVMe com migração de dados, instalação Windows/Linux, redes TCP/IP/RJ45, configuração de impressoras/periféricos e suporte presencial/remoto (AnyDesk, RDP).</li>
         </ul>
       </div>
     </section>
 
-    <!-- Projetos de Engenharia -->
     <section>
       <div class="section-title">Projetos de Engenharia &amp; Pesquisa em Destaque</div>
 
       <div class="item-block">
         <div class="item-header">
           <div class="item-title">
-            PersonalAgro ("Zé Agro") — Assistente Agronômico Multi-Agente &amp; Ciência Espacial
+            PersonalAgro ("Zé Agro") — Assistente Agronômico Multimodal (WhatsApp, LLMs &amp; NASA)
             <span class="item-badge item-badge-space">NASA Space Apps Challenge</span>
           </div>
           <div class="item-date">2026</div>
         </div>
-        <div class="item-subtitle">Criador &amp; Engenheiro Full-Stack / IA | Node.js, Express, Supabase/PostgreSQL, Baileys (WhatsApp), Groq, Gemini, Cerebras, NASA POWER/GIBS, Open-Meteo, FFmpeg</div>
+        <div class="item-subtitle">Criador &amp; Backend / AI Engineer | <a href="https://github.com/cauacreis/PersonalAgro" target="_blank">github.com/cauacreis/PersonalAgro</a> · Node.js, Express 5, Baileys, Supabase</div>
         <ul class="item-bullets">
-          <li><strong>Inclusão Digital &amp; Impacto Social (Segurança Alimentar):</strong> Construí um assistente agronômico 100% gratuito e zero-app/zero-login no WhatsApp voltado à agricultura familiar (público com &gt;80% sem assistência técnica e ~25% com barreira de leitura), validado com <strong>26 usuários reais</strong> em texto, áudio e fotos, ao implementar pipeline de voz acessível (<code>FFmpeg</code> + Whisper/Gemini + TTS com tradução fonética de termos técnicos) e trava anônima anti-efeito manada conectada a canais de escoamento (CEASA, cooperativas e CONAB/PAA/PNAE).</li>
-          <li><strong>Ciência Espacial da NASA &amp; Dados Reais:</strong> Desenvolvi um motor determinístico de rotação de culturas e painel geoespacial (<code>/rotacao</code>, 10 endpoints REST) integrando <strong>NASA POWER</strong> (umidade na raiz <code>GWETROOT</code>, chuva e calor), camadas ao vivo <strong>NASA GIBS</strong> (MODIS NDVI e SMAP L4), Open-Meteo (FAO ET0 14d), IBGE (SIDRA PAM), CEASA e ANP/Diesel, sustentado por <strong>925 asserções em 4 suítes de testes automatizados</strong>.</li>
-          <li><strong>Arquitetura Multi-Agente de Baixo Custo:</strong> Viabilizei operação gratuita em escala com <strong>10 agentes especialistas</strong>, 16 ferramentas e 15 mil+ linhas em 30 módulos, reduzindo o contexto da base Embrapa em &gt;55%, o schema de ferramentas em até 75% e o modo degradado em 98% (<code>24,2k → 493 chars</code>), combinando filtros determinísticos/Levenshtein 0-token, micro-agentes paralelos e pool multi-provedor com failover automático (Groq, Gemini e Cerebras).</li>
+          <li><strong>Acessibilidade Zero-UI &amp; Voz Rural:</strong> Eliminei barreiras de app e login para pequenos produtores ao arquitetar gateway conversacional via WhatsApp (áudio com <code>FFmpeg</code>/Whisper/<code>edge-tts</code> com tradutor fonético + fallback Google TTS, foto e texto) combinado a mapa web interativo (Express 5 + Leaflet).</li>
+          <li><strong>Arquitetura Híbrida (Determinística + 8 APIs de LLM):</strong> Reduzi alucinações numéricas e falhas de cota ao implementar 17 ferramentas determinísticas (<code>function calling</code>), fatiamento dinâmico de 11 dossiês curados a partir de referências Embrapa, 2 micro-agentes por pergunta composta e failover em 8 APIs de LLM (Groq, Gemini, Cerebras, GitHub Models, Mistral, OpenRouter, SambaNova e NVIDIA), cruzando dados reais da <strong>NASA POWER</strong> (<code>GWETROOT</code>/<code>GWETTOP</code>), <strong>NASA GIBS WMTS</strong> (MODIS NDVI/SMAP), Open-Meteo (FAO ET0 14d), IBGE (5.570 municípios / SIDRA PAM 5457), diesel UF e cotações (Notícias Agrícolas, CEASA-PR, AwesomeAPI).</li>
+          <li><strong>Motor de Viabilidade, Gestão Rural &amp; Testes:</strong> Desenvolvi calculadora de ROI/viabilidade de insumos com trava matemática anti-contradição, rotação com trava regional anti-efeito manada, caderno/contas/lembretes, persistência híbrida Supabase + disco offline e validação por <strong>5 suítes de testes automatizados</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            PersonSchool — Diagnóstico Pedagógico e Planejamento Adaptativo com IA
+            <span class="item-badge">Next.js 16 · Vercel AI SDK v7 · 45 Testes Vitest</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Arquiteto &amp; Engenheiro Full-Stack | MVP em Produção na Vercel · Supabase PostgreSQL (RLS)</div>
+        <ul class="item-bullets">
+          <li><strong>Arquitetura Full-Stack &amp; RLS:</strong> Arquitetei e publiquei aplicação em <strong>Next.js 16 (App Router), React 19, TypeScript e Tailwind CSS v4</strong> (16 páginas, 34 rotas REST e 12 tabelas PostgreSQL isoladas por Row-Level Security no Supabase).</li>
+          <li><strong>IA Estruturada Anti-Alucinação:</strong> Implementei pipeline <code>Output.object + Zod</code> com fallback em cascata (Gemini → Groq → OpenRouter) sob orçamento serverless (52s/60s), validado pelo auditor determinístico <code>question-validator</code> contra alternativas matematicamente equivalentes.</li>
+          <li><strong>Portal do Aluno, KaTeX &amp; Segurança:</strong> Construí avaliação sem cadastro via código/QR (token SHA-256 <code>timingSafeEqual</code>, diagnóstico adaptativo em 2 etapas, 3 tentativas, sinais anti-cola e correção híbrida com sobrescrita docente), extração de ementas (<code>.pdf</code>/<code>.docx</code>/<code>.txt</code>/<code>.md</code> com magic bytes), KaTeX, exportação <code>.docx</code>/A4, CSP/HSTS, scanner anti-segredos e <strong>45 testes em 11 suítes Vitest</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            Bodega do Vidigal — Sistema POS, KDS e Dashboard Financeiro Offline-First
+            <span class="item-badge">React Native · Kotlin · 46 Testes Jest</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Arquiteto de Software &amp; Engenheiro Mobile | React Native 0.88 / Expo SDK 58 / SQLite</div>
+        <ul class="item-bullets">
+          <li><strong>Servidor WebSocket Nativo em Kotlin (100% Sem Internet):</strong> Desenvolvi app multiplataforma unindo POS, KDS e Dashboard financeiro offline em SQLite (<code>expo-sqlite</code>), implementando módulo nativo Android em <strong>Kotlin</strong> (<code>LocalHubModule</code> + <code>LocalHubWebSocketServer</code> via <code>Java-WebSocket</code> na porta 8080 + Config Plugin) embutido no APK com descoberta paralela de IP, pareamento QR (<code>expo-camera</code>) e reconexão exponencial entre Android (APK) e iOS (Expo Go).</li>
+          <li><strong>Outbox Supabase, Operação &amp; EAS Build:</strong> Modelei persistência local transacional com fila Outbox para Supabase, contador consolidado de chapa, fila FIFO com alertas, rolagem automática sem perda de histórico e expurgo configurável; validei com <strong>46 testes em 8 suítes Jest</strong> e entreguei APK de produção Android via EAS Build + OTA via EAS Update.</li>
         </ul>
       </div>
 
@@ -436,140 +308,45 @@
         <div class="item-header">
           <div class="item-title">
             OrenAI — SaaS B2B de Prospectividade Mineral &amp; Artigo Científico (IEEE TSE)
-            <span class="item-badge">MAS / XAI</span>
+            <span class="item-badge">MAS / MoE · XAI (SHAP)</span>
           </div>
           <div class="item-date">2025 – Presente</div>
         </div>
-        <div class="item-subtitle">Líder Técnico &amp; Arquiteto de Software / MAS | Pesquisador UniEVANGÉLICA · <a href="https://github.com/cauacreis/OrenAI" target="_blank">github.com/cauacreis/OrenAI</a></div>
+        <div class="item-subtitle">Líder Técnico &amp; Arquiteto MAS | <a href="https://github.com/cauacreis/OrenAI" target="_blank">github.com/cauacreis/OrenAI</a></div>
         <ul class="item-bullets">
-          <li><strong>Arquitetura Multi-Agentes (MAS / MoE):</strong> Arquitetei sistema distribuído em contêineres Docker isolados por commodity mineral, reduzindo o risco e custo de furos secos de sondagem (mercado global de US$ 12B/ano).</li>
-          <li><strong>Ensemble MAPDA &amp; XAI:</strong> Co-desenvolvi motor preditivo combinando Gradient Boosting (XGBoost/LightGBM) para dados geoquímicos tabulares com CNNs para imagens espaciais, integrando interpretabilidade matemática via SHAP (100% dos alvos explicados sem modelo caixa-preta).</li>
-          <li><strong>Interface HITL &amp; Visualização 3D:</strong> Desenvolvi visualizador 3D de subsuperfície em Three.js/WebGL com malhas e nuvens de pontos de corpos mineralizados, mapa geoespacial 2D interativo e fluxo Human-in-the-Loop com Active Learning.</li>
-          <li><strong>Artigo IEEE:</strong> Coautor de artigo científico submetido à conceituada revista <em>IEEE Transactions on Software Engineering</em> (status: aguardando aprovação dos autores), responsável pelos diagramas de arquitetura, modelagem lógica de dados e especificação formal.</li>
+          <li>Arquitetei sistema Multi-Agentes (MAS/MoE) em contêineres Docker com ensemble <strong>XGBoost/LightGBM + CNN</strong> e interpretabilidade matemática via <strong>SHAP</strong> (100% dos alvos explicados), visualizador 3D em <strong>Three.js/WebGL</strong> e fluxo Human-in-the-Loop; coautor de artigo submetido à <em>IEEE Transactions on Software Engineering</em> (diagramas, modelagem e especificação formal).</li>
         </ul>
       </div>
 
       <div class="item-block">
         <div class="item-header">
           <div class="item-title">
-            Bodega do Vidigal — Sistema de Gestão de Pedidos Offline-First (POS &amp; KDS)
-            <span class="item-badge">React Native / Expo SDK 58</span>
-          </div>
-          <div class="item-date">2026</div>
-        </div>
-        <div class="item-subtitle">Arquiteto de Software &amp; Engenheiro Mobile | React Native · SQLite Local · WebSockets P2P</div>
-        <ul class="item-bullets">
-          <li><strong>Arquitetura Offline-First &amp; P2P Sem Internet:</strong> Concebi e entreguei ecossistema completo de Ponto de Venda (POS) e Tela de Cozinha (KDS) operando 100% offline via rede local móvel (hotspot direto do aparelho), sincronizando comandas por WebSockets locais com latência &lt; 10ms e zero custo de infraestrutura de rede ou dados móveis.</li>
-          <li><strong>Persistência Local &amp; Outbox Pattern:</strong> Modelei banco local SQLite com arquitetura transacional tolerante a quedas (Outbox pattern), assegurando persistência atômica, histórico de turnos e zero duplicidade de comandas mesmo em caso de desligamento abrupto de terminais.</li>
-          <li><strong>Fila FIFO &amp; "Contador de Carnes" Touchless:</strong> Desenvolvi interface KDS desenhada para operação sob calor e gordura na chapa, integrando somador automático em tempo real da quantidade de blends necessários por prioridade cronológica (FIFO) sem necessidade de toque na tela, além de observações individuais por item.</li>
-          <li><strong>Testes &amp; Confiabilidade Operacional:</strong> Implementei esteira de 37 testes automatizados (unitários e ponta a ponta via Jest) cobrindo ciclo de vida de pedidos, confirmação de entrega pelo balcão e rotina de auto-reset programado no fechamento.</li>
-        </ul>
-      </div>
-
-      <div class="item-block">
-        <div class="item-header">
-          <div class="item-title">
-            GymFlow — Plataforma Mobile-First Smart Gym SaaS
-            <span class="item-badge">Next.js / Capacitor</span>
-          </div>
-          <div class="item-date">Set 2026</div>
-        </div>
-        <div class="item-subtitle">Arquiteto de Software &amp; Engenheiro Full-Stack | <a href="https://gymflow-weld.vercel.app" target="_blank">gymflow-weld.vercel.app</a></div>
-        <ul class="item-bullets">
-          <li><strong>Arquitetura Mobile-First &amp; Play Store Ready:</strong> Desenvolvi em Next.js 14, TypeScript e Tailwind CSS, otimizado para smartphones com viewport nativo (<code>viewport-fit=cover</code>), navegação háptica e ponte Capacitor Android pronta para empacotamento APK/AAB.</li>
-          <li><strong>Catraca Digital Anti-Fraude (GymFlow Pass):</strong> Criei token rotativo criptografado em QR Code de alta resolução com renovação a cada 30 segundos em memória, prevenindo compartilhamento indevido de telas ou fraudes de portaria.</li>
-          <li><strong>Ficha Interativa &amp; Carga Dinâmica:</strong> Implementei construtor de treinos (Split A/B/C) com contagem regressiva háptica de descanso e cálculo em tempo real de tonelagem e volume de carga levantada.</li>
-          <li><strong>GymBot AI &amp; Monetização:</strong> Integrei assistente com motor duplo (conhecimento biomecânico determinístico + Google Gemini API) e checkout com Mercado Pago (PIX e cartão de crédito).</li>
-        </ul>
-      </div>
-
-      <div class="item-block">
-        <div class="item-header">
-          <div class="item-title">
-            LeadProspector &amp; LinkedinTalk — Agentes Autônomos de IA &amp; Prospecção B2B
-            <span class="item-badge">Open Source / Agentic</span>
+            GymFlow, LeadProspector, CoreSync CRM &amp; MicroOS — Ecossistema Complementar
+            <span class="item-badge">Next.js · Meta API · Java 21 · C</span>
           </div>
           <div class="item-date">2025 – 2026</div>
         </div>
-        <div class="item-subtitle">Arquiteto de Software &amp; Engenheiro de IA (Open Source)</div>
         <ul class="item-bullets">
-          <li><strong>Agente Autônomo WhatsApp (LeadProspector):</strong> Construí sistema autônomo (Python 3.11, Docker Compose, Redis, PostgreSQL) que integra 9 fontes de dados (Apollo, Hunter, Google Maps, LinkedIn), scoring híbrido de ICP (regras 40% + LLM 60%) e máquina de estados de 8 estágios com suporte dual a Baileys e Meta Business API.</li>
-          <li><strong>Copiloto Human-in-the-Loop (LinkedinTalk):</strong> Criei copiloto de personal branding em Python (FastAPI) e TypeScript com banco Postgres/SQLite, arquitetura defensiva anti-ban, testes automatizados e esteira de CI/CD via GitHub Actions.</li>
-        </ul>
-      </div>
-
-      <div class="item-block">
-        <div class="item-header">
-          <div class="item-title">
-            CoreSync CRM &amp; NexoTrade-OS — Engenharia Backend de Alta Performance
-            <span class="item-badge">Java 21 / Spring Boot 3</span>
-          </div>
-          <div class="item-date">2026</div>
-        </div>
-        <div class="item-subtitle">Engenheiro Backend Java 21 / Spring Boot 3</div>
-        <ul class="item-bullets">
-          <li><strong>Isolamento Multi-Tenant (CoreSync CRM):</strong> Projetei SaaS B2B com Spring Boot 3.2 e Java 21, utilizando partição de inquilinos em memória com <code>TenantContext</code> via <code>ThreadLocal</code> ancorado no token JWT, auditoria limpa com Spring AOP e orquestração via Telegram Bot com Groq (Llama 3) e Whisper.</li>
-          <li><strong>Motor Financeiro de Baixa Latência (NexoTrade-OS):</strong> Desenvolvi engine de paper trading consumindo stream de cotações em tempo real da Binance via WebSockets, orquestrado com Java 21 Virtual Threads e robô autônomo de arbitragem por volatilidade de Média Móvel (SMA-50).</li>
-        </ul>
-      </div>
-
-      <div class="item-block">
-        <div class="item-header">
-          <div class="item-title">
-            MicroOS — Microkernel x86 32-bit em C do Zero
-            <span class="item-badge">Systems Programming / C</span>
-          </div>
-          <div class="item-date">2026</div>
-        </div>
-        <div class="item-subtitle">Desenvolvedor de Sistemas Operacionais | <a href="https://github.com/cauacreis/MicroOS" target="_blank">github.com/cauacreis/MicroOS</a></div>
-        <ul class="item-bullets">
-          <li>Desenvolvi microkernel educacional x86 em C e Assembly (GAS) executado no QEMU via Multiboot, com paginação de 2 níveis, isolamento de processos em Ring 3, escalonador round-robin preemptivo (PIT 100Hz), troca de contexto, IPC por portas/mensagens e drivers em userspace.</li>
+          <li><strong>GymFlow (<a href="https://gymflow-weld.vercel.app" target="_blank">gymflow-weld.vercel.app</a>) &amp; LeadProspector:</strong> SaaS mobile-first (Next.js 14/TS/Capacitor, QR rotativo 30s, GymBot AI e Mercado Pago); agente autônomo Python (Docker/Redis/PostgreSQL) com suporte dual a <strong>Meta Business API</strong> e Baileys + copiloto FastAPI/TS com CI/CD GitHub Actions.</li>
+          <li><strong>CoreSync CRM, NexoTrade-OS &amp; MicroOS (<a href="https://github.com/cauacreis/MicroOS" target="_blank">github.com/cauacreis/MicroOS</a>):</strong> SaaS Multi-Tenant em <strong>Java 21 / Spring Boot 3</strong> (<code>TenantContext</code> JWT + Spring AOP + Virtual Threads) e microkernel x86 32-bit em C e Assembly (GAS) no QEMU com paginação de 2 níveis, Ring 3 e IPC.</li>
         </ul>
       </div>
     </section>
 
-    <!-- Formação -->
     <section>
-      <div class="section-title">Formação Acadêmica</div>
-      
+      <div class="section-title">Formação Acadêmica, Certificações &amp; Idiomas</div>
       <div class="item-block">
         <div class="item-header">
           <div class="item-title">Bacharelado em Engenharia de Software — UniEVANGÉLICA (Anápolis, GO)</div>
           <div class="item-date">Fev 2025 – Dez 2028 (Previsão)</div>
         </div>
-        <div class="item-subtitle">4º Período · Aulas no período noturno (disponibilidade integral)</div>
         <ul class="item-bullets">
-          <li><strong>Liderança &amp; Atividades:</strong> Vice-Presidente do Diretório Acadêmico CodeUp; Diretor de Artes &amp; Cultura (E-games / Robocode).</li>
-          <li><strong>Reconhecimentos &amp; Eventos:</strong> Participação no <strong>NASA Space Apps Challenge</strong> (PersonalAgro / "Zé Agro"); Finalista do <strong>Start Agro Innovation 2025</strong>; Participante do <strong>PuzzleWeek 2025</strong>; Coautor de artigo científico submetido à <strong>IEEE Transactions on Software Engineering (IEEE TSE)</strong>.</li>
+          <li><strong>4º Período · Aulas noturnas (disponibilidade integral):</strong> Vice-Presidente do Diretório Acadêmico CodeUp; Diretor de Artes &amp; Cultura (E-games / Robocode); Participação no <strong>NASA Space Apps Challenge</strong>; Finalista do <strong>Start Agro Innovation 2025</strong>; PuzzleWeek 2025; Coautor submetido à <strong>IEEE TSE</strong>.</li>
+          <li><strong>Programador Desktop (SQL, C#, Java, POO, UML) — Instituto Mix (Out 2022 – Jun 2024):</strong> Formação prática concluída.</li>
+          <li><strong>Certificações &amp; Idiomas:</strong> Scrum Fundamentals Certified (SFC™ — 03/2026) · Storytelling e Comunicação Técnica (2025) · Português (Nativo) · Inglês (Avançado — escrita científica, documentação e conversação profissional) · Espanhol (Básico).</li>
         </ul>
-      </div>
-
-      <div class="item-block">
-        <div class="item-header">
-          <div class="item-title">Programador Desktop — Trilha de Certificação — Instituto Mix</div>
-          <div class="item-date">Out 2022 – Jun 2024 (Concluído)</div>
-        </div>
-        <ul class="item-bullets">
-          <li>Formação prática presencial em Banco de Dados Relacional (SQL), C# (Mód. 1–2), Java (Mód. 1–2), Lógica de Programação, POO e Modelagem UML.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Certificações e Idiomas -->
-    <section>
-      <div class="section-title">Certificações &amp; Idiomas</div>
-      <div class="skills-block">
-        <div class="skill-row">
-          <span class="skill-label">Certificações:</span>
-          <span class="skill-val">Scrum Fundamentals Certified (SFC™) — SCRUMstudy (ID: 03/2026) · Storytelling e Comunicação Técnica — UniEVANGÉLICA (2025) · Formação Programador Desktop (C#, Java, SQL, POO, UML) — Instituto Mix (2024) · Fundamentos de Redes TCP/IP &amp; Manutenção de Hardware</span>
-        </div>
-        <div class="skill-row">
-          <span class="skill-label">Idiomas:</span>
-          <span class="skill-val">Português (Nativo) · Inglês (Avançado — Leitura técnica, escrita de artigos científicos e conversação profissional) · Espanhol (Básico)</span>
-        </div>
       </div>
     </section>
   </div>
-
 </body>
 </html>

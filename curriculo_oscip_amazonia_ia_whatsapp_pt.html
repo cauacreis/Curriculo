@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo — Cauã Felype Caetano Reis (Dev de IA + WhatsApp · OSCIP Amazônia)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #059669;
+      --accent-bg: #ecfdf5;
+      --accent-border: #a7f3d0;
+      --text: #334155;
+      --text-dark: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+      --tag-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #f8fafc;
+      color: var(--text);
+      line-height: 1.4;
+      font-size: 11.4px;
+      -webkit-font-smoothing: antialiased;
+      padding: 16px;
+    }
+    .page-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--bg);
+      padding: 28px 36px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+      border-radius: 8px;
+    }
+    header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 9px;
+      margin-bottom: 11px;
+    }
+    h1.name {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .title-role {
+      font-size: 12.2px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .title-role span.dot { color: var(--text-muted); font-size: 10px; }
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 10.9px;
+      color: var(--text-muted);
+    }
+    .contact-item { display: inline-flex; align-items: center; gap: 4px; }
+    .contact-item a { color: var(--text-muted); text-decoration: none; font-weight: 500; }
+    .contact-item a:hover { color: var(--accent); text-decoration: underline; }
+    section { margin-bottom: 11.5px; }
+    section:last-child { margin-bottom: 0; }
+    .section-title {
+      font-size: 11.1px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+    .section-title::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    p.summary { color: var(--text); font-size: 11.1px; line-height: 1.42; text-align: justify; }
+    .skills-block { display: flex; flex-direction: column; gap: 4px; font-size: 10.9px; }
+    .skill-row { display: flex; gap: 8px; line-height: 1.35; }
+    .skill-label { font-weight: 700; color: var(--text-dark); min-width: 205px; flex-shrink: 0; }
+    .skill-val { color: var(--text); }
+    .item-block {
+      margin-bottom: 9.5px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .item-block:last-child { margin-bottom: 0; }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 1.5px;
+    }
+    .item-title { font-size: 11.9px; font-weight: 700; color: var(--text-dark); }
+    .item-title a { color: var(--text-dark); text-decoration: none; }
+    .item-badge {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      padding: 0.5px 5.5px;
+      border-radius: 4px;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .item-date { font-size: 10.3px; font-weight: 500; color: var(--text-muted); flex-shrink: 0; white-space: nowrap; }
+    .item-subtitle { font-size: 10.7px; font-weight: 600; color: var(--text-muted); margin-bottom: 3px; }
+    .item-subtitle a { color: var(--accent); text-decoration: none; }
+    ul.item-bullets { list-style-type: none; padding-left: 0; }
+    ul.item-bullets li {
+      position: relative;
+      padding-left: 12px;
+      margin-bottom: 2.5px;
+      font-size: 10.85px;
+      color: var(--text);
+      line-height: 1.36;
+      text-align: justify;
+    }
+    ul.item-bullets li:last-child { margin-bottom: 0; }
+    ul.item-bullets li::before { content: "•"; position: absolute; left: 2px; color: var(--accent); font-weight: bold; }
+    ul.item-bullets li strong { color: var(--text-dark); font-weight: 600; }
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.7px;
+      background-color: var(--tag-bg);
+      border: 1px solid var(--border);
+      padding: 0.5px 3.5px;
+      border-radius: 3px;
+      color: #0f172a;
+    }
+    @media print {
+      body { background-color: #ffffff; padding: 0; }
+      .page-container { padding: 0; box-shadow: none; max-width: 100%; }
+      .item-block { page-break-inside: avoid; break-inside: avoid; }
+      @page { margin: 9.5mm 11.5mm; size: A4 portrait; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <header>
+      <h1 class="name">Cauã Felype Caetano Reis</h1>
+      <div class="title-role">
+        <span>Desenvolvedor de IA &amp; Integração WhatsApp</span>
+        <span class="dot">•</span>
+        <span>Voz/Áudio Acessível, RAG, APIs &amp; LGPD</span>
+      </div>
+      <div class="contact-bar">
+        <div class="contact-item">📍 Goiás — Brasil (100% Remoto · PJ)</div>
+        <div class="contact-item">📞 (62) 9 9452-1953</div>
+        <div class="contact-item">✉️ <a href="mailto:caua.reis.dev@gmail.com">caua.reis.dev@gmail.com</a></div>
+        <div class="contact-item">🔗 <a href="https://linkedin.com/in/cauafelypereis" target="_blank">linkedin.com/in/cauafelypereis</a></div>
+        <div class="contact-item">💻 <a href="https://github.com/cauacreis" target="_blank">github.com/cauacreis</a></div>
+        <div class="contact-item">🌐 <a href="https://gymflow-weld.vercel.app" target="_blank">Portfólio / Vercel</a></div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">Resumo Profissional</div>
+      <p class="summary">
+        Engenheiro de Software e Desenvolvedor Full-Stack &amp; IA com experiência prática comprovada construindo <strong>assistentes multimodais no WhatsApp voltados a produtores rurais e público com baixa familiaridade de leitura</strong>. Criador do <strong>PersonalAgro ("Zé Agro")</strong> (contexto <strong>NASA Space Apps Challenge</strong>), gateway WhatsApp zero-app/zero-login com fluxo completo de <strong>áudio acessível (FFmpeg, Whisper STT e TTS com tradução fonética)</strong>, visão de imagens, arquitetura híbrida determinística (17 ferramentas, fatiamento de base de conhecimento e failover entre 8 APIs de LLM) e gestão financeira/crédito no campo. Experiência direta com <strong>Meta Business API (Cloud API)</strong>, webhooks e máquinas de estado com transbordo humano no <strong>LeadProspector</strong>; isolamento estrito de dados por perfil de usuário (<strong>PostgreSQL RLS</strong>) e confirmação/sobrescrita humana no <strong>PersonSchool</strong> (Next.js 16 em produção); e conformidade <strong>LGPD em produção</strong> (termos, consentimento, exportação/remoção de dados e criptografia AES-128-CBC + HMAC-SHA256) com <strong>1.046 testes automatizados</strong> no <strong>Bot Trade CS / SKZ Trading</strong>. Disponibilidade integral para atuação PJ remota e entrega em 90 dias para homologação.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-title">Competências-Chave para o Projeto (OSCIP Amazônia)</div>
+      <div class="skills-block">
+        <div class="skill-row">
+          <span class="skill-label">WhatsApp, API Oficial &amp; Transbordo:</span>
+          <span class="skill-val">Meta Business API (Cloud API), Webhooks transacionais, Templates de Notificação/Alertas (vencimentos e pendências), Baileys, Máquinas de Estado Conversacionais e Handoff Humano com preservação integral de histórico</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">IA Generativa, RAG &amp; Voz Rural:</span>
+          <span class="skill-val">LLMs (OpenAI, Claude, Gemini, Groq, Cerebras, OpenRouter), Function Calling (Tool Use), RAG com fatiamento dinâmico de contexto, Guardrails Anti-Alucinação e Confirmação Explícita antes de mutações; Pipeline de Voz (<code>FFmpeg</code> + Whisper STT + <code>edge-tts</code> <code>.ogg</code> / Google TTS com tradução fonética) e Visão Computacional</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Plataforma Web, APIs &amp; Dados:</span>
+          <span class="skill-val">Node.js (ESM, Express 5), TypeScript, Next.js 16 / React 19, Python (FastAPI, <code>asyncio</code>), PostgreSQL / Supabase (Auth SSR, Row-Level Security por perfil), MySQL 8, Redis, SQLite (Offline-First / Outbox)</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">LGPD, Segurança &amp; Qualidade:</span>
+          <span class="skill-val">Fluxos completos de conformidade LGPD (termo, consentimento, exportação e remoção de dados), Criptografia AES-128-CBC + HMAC-SHA256 / Ed25519, Tokens SHA-256 (<code>timingSafeEqual</code>), 2FA/TOTP, CSRF, Rate Limiting e Testes Automatizados (<code>pytest</code>, <code>Vitest</code>, <code>Jest</code> — 1.137+ testes somados)</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Portfólio de Chatbots, IA &amp; Sistemas em Produção</div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            PersonalAgro ("Zé Agro") — Assistente Agronômico &amp; Financeiro no WhatsApp
+            <span class="item-badge">Voz Rural · Agro · NASA Space Apps</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Criador &amp; Engenheiro Full-Stack / IA | <a href="https://github.com/cauacreis/PersonalAgro" target="_blank">github.com/cauacreis/PersonalAgro</a> · Node.js, Express 5, Baileys, Supabase</div>
+        <ul class="item-bullets">
+          <li><strong>Atendimento por Áudio, Foto e Texto para Público Rural:</strong> Construí gateway conversacional no WhatsApp sem necessidade de aplicativo ou login (Node.js/Baileys + mapa web Express 5/Leaflet), processando áudio recebido com limpeza via <code>FFmpeg</code>, transcrição <strong>Whisper</strong>, análise visual de fotos e resposta automática em áudio <code>.ogg</code> (<code>edge-tts</code> com tradutor fonético para termos técnicos + fallback Google TTS).</li>
+          <li><strong>Arquitetura Híbrida (RAG Fatiado + 17 Ferramentas + Failover Multi-LLM):</strong> Eliminei chutes numéricos da IA implementando 17 ferramentas determinísticas (<code>function calling</code>), fatiamento dinâmico por tópico sobre 11 dossiês agronômicos curados (referências Embrapa), 2 micro-agentes para perguntas compostas e failover automático em 8 APIs de LLM (Groq, Gemini, Cerebras, GitHub Models, Mistral, OpenRouter, SambaNova e NVIDIA), cruzando dados reais da NASA POWER/GIBS, Open-Meteo, IBGE (5.570 municípios / SIDRA PAM), diesel UF e cotações.</li>
+          <li><strong>Gestão Financeira Rural, Alertas &amp; Testes:</strong> Implementei calculadora de viabilidade/ROI para crédito e insumos com trava anti-contradição matemática, caderno de campo, contas, lembretes automatizados, persistência híbrida Supabase + disco local offline e validação por <strong>5 suítes de testes automatizados</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            LeadProspector — Agente WhatsApp com Meta Business API &amp; Transbordo
+            <span class="item-badge">Meta Cloud API · Webhooks · Handoff</span>
+          </div>
+          <div class="item-date">2025 – 2026</div>
+        </div>
+        <div class="item-subtitle">Arquiteto de Software &amp; Engenheiro de IA | <a href="https://github.com/cauacreis/LeadProspector" target="_blank">github.com/cauacreis/LeadProspector</a> · Python, PostgreSQL, Redis, Docker</div>
+        <ul class="item-bullets">
+          <li><strong>Meta Cloud API &amp; Histórico Estruturado:</strong> Desenvolvi agente autônomo com suporte dual à <strong>Meta Business API (Cloud API oficial)</strong> e Baileys via webhooks, mantendo histórico completo das conversas e contexto por usuário em banco relacional PostgreSQL + Redis.</li>
+          <li><strong>Máquina de Estados &amp; Passagem para Humano:</strong> Modelei máquina de estados de 8 estágios com qualificação híbrida (regras determinísticas 40% + LLM 60%), detecção de objeções e roteamento seguro para atendimento humano preservando toda a trilha da conversa.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            PersonSchool — Plataforma Web com IA Estruturada &amp; RLS por Perfil
+            <span class="item-badge">Next.js 16 · RLS · 45 Testes Vitest</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Arquiteto &amp; Engenheiro Full-Stack | MVP em Produção na Vercel · Supabase PostgreSQL</div>
+        <ul class="item-bullets">
+          <li><strong>Controle por Perfil (RLS) &amp; Fallback Multi-LLM:</strong> Publiquei aplicação web (Next.js 16, React 19, TypeScript, 34 rotas REST e 12 tabelas PostgreSQL isoladas por <strong>Row-Level Security</strong>) com geração estruturada via Vercel AI SDK v7 (<code>Output.object + Zod</code>) e fallback em cascata (Gemini → Groq → OpenRouter).</li>
+          <li><strong>Auditoria Determinística &amp; Revisão Humana:</strong> Implementei auditor determinístico anti-alucinação (<code>question-validator</code>), acesso por token SHA-256 (<code>timingSafeEqual</code>), sobrescrita humana sobre saídas de IA, CSP/HSTS, magic bytes e <strong>45 testes em 11 suítes Vitest</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            Bot Trade CS / SKZ Trading — Produção 24/7, LGPD &amp; 1.046 Testes
+            <span class="item-badge">LGPD em Produção · 1.046 Testes pytest</span>
+          </div>
+          <div class="item-date">Jul 2026 – Presente</div>
+        </div>
+        <div class="item-subtitle">Desenvolvedor Full-Stack &amp; Arquiteto | <a href="https://skztrading.com" target="_blank">skztrading.com</a> · Python, React 19, PHP, MySQL 8</div>
+        <ul class="item-bullets">
+          <li><strong>Fluxos LGPD &amp; Segurança Financeira em Produção:</strong> Construí SPA React 19 + API REST PHP/MySQL 8 com <strong>endpoints completos de LGPD</strong> (termo, consentimento, exportação e remoção de dados), criptografia AES-128-CBC + HMAC-SHA256 (MAC-then-Decrypt), 2FA/TOTP, CSRF timing-safe e alertas/bloqueios financeiros automatizados via webhooks PIX.</li>
+          <li><strong>Confiabilidade &amp; 1.046 Testes Automatizados:</strong> Mantive cluster de 12 workers Python assíncronos via PM2 com rate limiting e watchdog de saúde, coberto por <strong>1.046 casos em <code>pytest</code></strong> (unitários, concorrência e adversariais).</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            Bodega do Vidigal &amp; OrenAI (IEEE TSE) — Offline-First &amp; Human-in-the-Loop
+            <span class="item-badge">Kotlin · Outbox Supabase · IEEE TSE</span>
+          </div>
+          <div class="item-date">2025 – 2026</div>
+        </div>
+        <ul class="item-bullets">
+          <li><strong>Resiliência em Baixa Conectividade (Bodega do Vidigal):</strong> App React Native + servidor WebSocket nativo Android em <strong>Kotlin</strong> com fila Outbox em SQLite para sincronização eventual com Supabase e <strong>46 testes Jest</strong> (aplicável a regiões rurais/amazônicas com internet instável).</li>
+          <li><strong>OrenAI (IEEE TSE):</strong> Coautor de artigo científico submetido à revista <em>IEEE Transactions on Software Engineering</em> sobre arquitetura multi-agente Dockerizada, IA Explicável (SHAP) e fluxos Human-in-the-Loop.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Formação, Reconhecimento Agro &amp; Certificações</div>
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">Bacharelado em Engenharia de Software — UniEVANGÉLICA (Anápolis, GO)</div>
+          <div class="item-date">Fev 2025 – Dez 2028 (Previsão)</div>
+        </div>
+        <ul class="item-bullets">
+          <li><strong>4º Período · Aulas noturnas (disponibilidade integral PJ):</strong> Finalista do <strong>Start Agro Innovation 2025</strong> · Participação no <strong>NASA Space Apps Challenge</strong> (PersonalAgro) · Vice-Presidente do Diretório Acadêmico CodeUp.</li>
+          <li><strong>Trilha Programador Desktop (SQL, C#, Java, POO, UML) — Instituto Mix (Out 2022 – Jun 2024).</strong></li>
+          <li><strong>Certificações &amp; Idiomas:</strong> Scrum Fundamentals Certified (SFC™ — 03/2026) · Storytelling e Comunicação Técnica (2025) · <strong>Português (Nativo)</strong> · <strong>Inglês (Avançado)</strong>.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
