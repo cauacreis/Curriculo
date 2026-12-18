@@ -1,30 +1,30 @@
 # CAUÃ FELYPE CAETANO REIS
-**Sócio de Tecnologia (CTO / Tech Lead) · Arquitetura Escalável, Mobile (Lojas), Segurança/LGPD & Produto**  
-Itaguaru / Anápolis — GO (Disponibilidade para Goiânia · Híbrido/Presencial/Remoto) · (62) 9 9452-1953 · [caua.reis.dev@gmail.com](mailto:caua.reis.dev@gmail.com)  
+**Desenvolvedor Full-Stack & Mobile · Arquiteto de Software · Python / TypeScript / Kotlin / IA**  
+Itaguaru / Anápolis, GO — Brasil · (62) 9 9452-1953 · [caua.reis.dev@gmail.com](mailto:caua.reis.dev@gmail.com)  
 [linkedin.com/in/cauafelypereis](https://linkedin.com/in/cauafelypereis) · [github.com/cauacreis](https://github.com/cauacreis) · [Portfólio / Vercel](https://gymflow-weld.vercel.app)
 
 ---
 
-## RESUMO EXECUTIVO & PROPOSTA DE VALOR
+## RESUMO PROFISSIONAL
 
-Engenheiro de Software e Arquiteto Full-Stack & Mobile (4º período na UniEVANGÉLICA, aulas noturnas — disponibilidade integral) com histórico comprovado de **levar produtos do zero à produção real assumindo responsabilidade ponta a ponta** (arquitetura, banco de dados, segurança/LGPD, custo de nuvem e operação 24/7). Arquiteto de sistema financeiro em produção com **12 workers assíncronos, cache multicamada L1/L2, conformidade LGPD completa e 1.046 testes automatizados** (**Bot Trade CS / SKZ Trading**); criador de app mobile publicado em APK de produção (**Bodega do Vidigal** — React Native / Expo EAS + módulo nativo Kotlin + OTA); autor de plataforma web em produção com **Supabase PostgreSQL + RLS estrito** (**PersonSchool**); e criador de produto conversacional pensado para **público simples sem jargões técnicos** (**PersonalAgro** — áudio, mapas Leaflet e controle rígido de custo de APIs). Líder técnico no **OrenAI** (artigo submetido à **IEEE TSE**), certificado em **Scrum (SFC™)** e **Storytelling & Comunicação Técnica**, preparado para ser o dono da operação no lançamento em Goiânia, estruturar padrões de engenharia e escalar o time técnico conforme a tração do negócio.
+Engenheiro de Software e Desenvolvedor Full-Stack & Mobile (4º período na UniEVANGÉLICA, aulas noturnas — disponibilidade integral) com histórico comprovado de **levar produtos do zero à produção real assumindo responsabilidade ponta a ponta** (arquitetura, banco de dados, segurança/LGPD, custo de nuvem e operação 24/7). Arquiteto de sistema financeiro em produção com **12 workers assíncronos, cache multicamada L1/L2, conformidade LGPD completa e 1.046 testes automatizados** (**Bot Trade CS / SKZ Trading**); criador de app mobile publicado em APK de produção (**Bodega do Vidigal** — React Native / Expo EAS + módulo nativo Kotlin + OTA); autor de plataforma web em produção com **Supabase PostgreSQL + RLS estrito** (**PersonSchool**); e criador de produto conversacional pensado para **público simples sem jargões técnicos** (**PersonalAgro** — áudio, mapas Leaflet e controle rígido de custo de APIs). Líder técnico no **OrenAI** (artigo submetido à **IEEE TSE**), certificado em **Scrum (SFC™)** e **Storytelling & Comunicação Técnica**, preparado para assumir responsabilidade técnica de ponta a ponta, definir padrões de engenharia, liderar times e escalar plataformas digitais com previsibilidade de custo.
 
 ---
 
-## PILARES TÉCNICOS E DE GESTÃO PARA A OPERAÇÃO
+## HABILIDADES TÉCNICAS & COMPETÊNCIAS
 
-- **Alta Escala, Cache & Controle de Custos:** Arquitetura orientada a redução de custos de servidor e APIs — cache L1 (RAM) + L2 (SQL), queries indexadas em PostgreSQL/MySQL, workers assíncronos com rate limiting, fallback/failover entre provedores externos e proxies de mapas/dados geoespaciais.
+- **Alta Escala, Cache & Custos:** Arquitetura orientada a redução de custos de servidor e APIs — cache L1 (RAM) + L2 (SQL), queries indexadas em PostgreSQL/MySQL, workers assíncronos com rate limiting, fallback/failover entre provedores externos e proxies de mapas/dados geoespaciais.
 - **Mobile, Web/PWA para Lojas & Recursos Nativos:** React Native (Expo SDK 58 / **EAS Build & EAS Update OTA**), Capacitor Android (ponte Web/PWA → app nativo), módulos nativos em Kotlin, câmera (`expo-camera`), permissões de dispositivo, geolocalização/mapas (`Leaflet` / IBGE 5.570 municípios) e preparação de pipelines para publicação Google Play & App Store.
-- **Segurança, Dados Sensíveis, LGPD & Antifraude:** **Fluxos completos de LGPD em produção** (termo, consentimento, exportação/exclusão), **Row-Level Security (RLS)** no Supabase PostgreSQL por perfil de usuário (ex.: contratante vs. prestador), criptografia AES-128-CBC + HMAC-SHA256 / Ed25519, Tokens SHA-256 (`timingSafeEqual`), 2FA/TOTP, CSP/HSTS e travas antifraude/antimá-fé em regras financeiras.
-- **UX Simples (Nível WhatsApp) & Regras de Negócio:** Experiência comprovada desenhando fluxos sem jargões técnicos para usuários de baixa familiaridade digital (PersonalAgro), além de alternância de perfis, upload validado por **magic bytes** e máquinas de estado multi-módulo.
-- **Ownership, Monitoramento & Liderança Técnica:** Operação 24/7 em VPS Linux (`PM2` watchdog, logs, saúde, CI/CD GitHub Actions, backups), liderança de time técnico (Code Review, GitFlow, documentação formal IEEE TSE), **Scrum (SFC™)** e tradução direta de trade-offs técnicos em custo de nuvem e impacto de faturamento para sócios comerciais/marketing.
+- **Segurança, Dados Sensíveis, LGPD & Antifraude:** **Fluxos completos de LGPD em produção** (termo, consentimento, exportação/exclusão), **Row-Level Security (RLS)** no Supabase PostgreSQL (isolamento estrito por perfil de usuário), criptografia AES-128-CBC + HMAC-SHA256 / Ed25519, Tokens SHA-256 (`timingSafeEqual`), 2FA/TOTP, CSP/HSTS e travas antifraude financeiras.
+- **UX Simples & Regras de Negócio Complexas:** Experiência comprovada desenhando fluxos intuitivos sem jargões técnicos para usuários de baixa familiaridade digital (PersonalAgro), além de alternância de perfis, upload validado por **magic bytes** e máquinas de estado multi-módulo.
+- **Ownership, Monitoramento & Liderança Técnica:** Operação 24/7 em VPS Linux (`PM2` watchdog, logs, saúde, CI/CD GitHub Actions, backups), liderança técnica (Code Review, GitFlow, documentação formal IEEE TSE), **Scrum (SFC™)** e tradução clara de trade-offs técnicos em custo de nuvem e impacto de negócio para áreas de produto, comercial e marketing.
 
 ---
 
-## EXPERIÊNCIA EM PRODUÇÃO & PROJETOS COMPROVADOS
+## EXPERIÊNCIA EM PRODUÇÃO & PROJETOS EM DESTAQUE
 
 ### **Bot Trade CS / SKZ Trading — Operação 24/7 & Cache L1/L2**
-*Arquiteto de Software & Dono Técnico da Operação | [skztrading.com](https://skztrading.com) | Jul 2026 – Presente*
+*Full-Stack Developer & Arquiteto de Software | [skztrading.com](https://skztrading.com) | Jul 2026 – Presente*
 - **Arquitetura Resiliente & Baixo Custo em VPS:** Operei 12 serviços concorrentes em Python (`asyncio`, `aiohttp`, `aiomysql`) gerenciados por PM2 (`ecosystem.config.js`) com watchdog de saúde, rate limiting por chave e **cache em duas camadas (RAM L1 + MySQL L2)** para evitar estouro de requisições e custos em APIs externas.
 - **LGPD, Segurança & Travas Antifraude:** Implementei **fluxos completos de conformidade LGPD** (termo, consentimento, exportação e remoção de dados), criptografia AES-128-CBC + HMAC-SHA256, assinatura Ed25519, 2FA/TOTP, proteção CSRF e travas financeiras anti-burla/breakeven — cobertos por **1.046 testes automatizados (`pytest`)**.
 
@@ -48,9 +48,9 @@ Engenheiro de Software e Arquiteto Full-Stack & Mobile (4º período na UniEVANG
 
 ---
 
-## FORMAÇÃO, LIDERANÇA & COMUNICAÇÃO DE NEGÓCIOS
+## FORMAÇÃO ACADÊMICA, LIDERANÇA & CERTIFICAÇÕES
 
-- **Bacharelado em Engenharia de Software** — UniEVANGÉLICA (Anápolis, GO) · *4º Período (2025–2028) · Aulas noturnas (disponibilidade integral para Goiânia e remoto)*
+- **Bacharelado em Engenharia de Software** — UniEVANGÉLICA (Anápolis, GO) · *4º Período (2025–2028) · Aulas noturnas (disponibilidade integral)*
   - **Liderança:** Vice-Presidente do Diretório Acadêmico CodeUp; Diretor de Artes & Cultura (gestão de equipes e eventos).
 - **Trilha Programador Desktop (SQL, C#, Java, POO, UML)** — Instituto Mix *(2022–2024)*
 - **Certificações & Idiomas:** **Storytelling e Comunicação Técnica** (UniEVANGÉLICA, 2025) · **Scrum Fundamentals Certified (SFC™)** (03/2026) · Português (Nativo) · Inglês (Avançado).

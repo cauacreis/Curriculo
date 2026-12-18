@@ -33,7 +33,7 @@ Abaixo estão todas as versões segmentadas por mercado, stack e oportunidade. C
 | Segmento / Vaga | Foco Técnico Principal | Idioma | 📥 Download PDF | 📝 Fonte Markdown |
 |---|---|:---:|:---:|:---:|
 | **Currículo Geral (Carro-Chefe)** | Python (`pytest` 1.046), TypeScript, Node.js, Kotlin, Next.js 16, Supabase/RLS, LGPD | PT-BR | [Baixar PDF](./Curriculo_Caua_Felype_Reis_Geral.pdf) | [Ver Markdown](./CURRICULO_CAUA_REIS.md) |
-| **CiaJob — Sócio de Tecnologia (CTO / Tech Lead)** | Alta Escala & Cache L1/L2, Mobile (EAS/Kotlin/Capacitor), Mapas, LGPD/RLS & Liderança | PT-BR | [Baixar PDF](./Caua_Reis_Socio_Tecnologia_CiaJob_PT.pdf) | [Ver Markdown](./CURRICULO_CIAJOB_SOCIO_TECH_PT.md) |
+| **Full-Stack & Mobile (Arquitetura, Lojas & LGPD)** | Alta Escala & Cache L1/L2, Mobile (EAS/Kotlin/Capacitor), Mapas, LGPD/RLS & Liderança | PT-BR | [Baixar PDF](./Curriculo_Caua_Felype_Reis_FullStack_Mobile.pdf) | [Ver Markdown](./CURRICULO_CAUA_REIS_FULLSTACK_MOBILE.md) |
 | **OSCIP Amazônia — Dev de IA + WhatsApp (PJ)** | Meta Cloud API / Baileys, RAG Fatiado, Voz Rural (FFmpeg/Whisper/TTS), LGPD | PT-BR | [Baixar PDF](./Caua_Reis_Dev_IA_WhatsApp_OSCIP_Amazonia_PT.pdf) | [Ver Markdown](./CURRICULO_OSCIP_AMAZONIA_IA_WHATSAPP_PT.md) |
 | **Askable — Software Engineer (AI Coding Tasks)** | Python, TypeScript/Node.js, Java 21, C, 925 Test Assertions, AI Evals & Docker | EN-US | [Baixar PDF](./Caua_Reis_Software_Engineer_AI_Tasks_Askable_EN.pdf) | [Ver Markdown](./CURRICULO_ASKABLE_AI_CODING_TASKS_EN.md) |
 | **Flex — Software Engineer (AI-Native Fintech)** | TypeScript, Node.js, PostgreSQL, React/Next.js, PIX Payments & Multi-Agent AI | EN-US | [Baixar PDF](./Caua_Reis_Software_Engineer_Flex_EN.pdf) | [Ver Markdown](./CURRICULO_FLEX_SOFTWARE_ENGINEER_EN.md) |
