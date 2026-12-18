@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo — Cauã Felype Caetano Reis (Sócio de Tecnologia / CTO)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #1d4ed8;
+      --accent-bg: #eff6ff;
+      --accent-border: #bfdbfe;
+      --text: #334155;
+      --text-dark: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+      --tag-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #f8fafc;
+      color: var(--text);
+      line-height: 1.38;
+      font-size: 11.2px;
+      -webkit-font-smoothing: antialiased;
+      padding: 16px;
+    }
+    .page-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--bg);
+      padding: 26px 34px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+      border-radius: 8px;
+    }
+    header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 9px;
+      margin-bottom: 11px;
+    }
+    h1.name {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .title-role {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .title-role span.dot { color: var(--text-muted); font-size: 10px; }
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 10.8px;
+      color: var(--text-muted);
+    }
+    .contact-item { display: inline-flex; align-items: center; gap: 4px; }
+    .contact-item a { color: var(--text-muted); text-decoration: none; font-weight: 500; }
+    .contact-item a:hover { color: var(--accent); text-decoration: underline; }
+    section { margin-bottom: 11px; }
+    section:last-child { margin-bottom: 0; }
+    .section-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+    .section-title::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    p.summary { color: var(--text); font-size: 10.95px; line-height: 1.4; text-align: justify; }
+    .skills-block { display: flex; flex-direction: column; gap: 4px; font-size: 10.8px; }
+    .skill-row { display: flex; gap: 8px; line-height: 1.34; }
+    .skill-label { font-weight: 700; color: var(--text-dark); min-width: 205px; flex-shrink: 0; }
+    .skill-val { color: var(--text); }
+    .item-block {
+      margin-bottom: 9.5px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .item-block:last-child { margin-bottom: 0; }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 1.5px;
+    }
+    .item-title { font-size: 11.8px; font-weight: 700; color: var(--text-dark); }
+    .item-title a { color: var(--text-dark); text-decoration: none; }
+    .item-badge {
+      display: inline-block;
+      font-size: 9.4px;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      padding: 0.5px 5.5px;
+      border-radius: 4px;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .item-date { font-size: 10.2px; font-weight: 500; color: var(--text-muted); flex-shrink: 0; white-space: nowrap; }
+    .item-subtitle { font-size: 10.6px; font-weight: 600; color: var(--text-muted); margin-bottom: 3px; }
+    .item-subtitle a { color: var(--accent); text-decoration: none; }
+    ul.item-bullets { list-style-type: none; padding-left: 0; }
+    ul.item-bullets li {
+      position: relative;
+      padding-left: 12px;
+      margin-bottom: 2.3px;
+      font-size: 10.75px;
+      color: var(--text);
+      line-height: 1.35;
+      text-align: justify;
+    }
+    ul.item-bullets li:last-child { margin-bottom: 0; }
+    ul.item-bullets li::before { content: "•"; position: absolute; left: 2px; color: var(--accent); font-weight: bold; }
+    ul.item-bullets li strong { color: var(--text-dark); font-weight: 600; }
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.6px;
+      background-color: var(--tag-bg);
+      border: 1px solid var(--border);
+      padding: 0.5px 3.5px;
+      border-radius: 3px;
+      color: #0f172a;
+    }
+    @media print {
+      body { background-color: #ffffff; padding: 0; }
+      .page-container { padding: 0; box-shadow: none; max-width: 100%; }
+      .item-block { page-break-inside: avoid; break-inside: avoid; }
+      @page { margin: 9mm 11mm; size: A4 portrait; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <header>
+      <h1 class="name">Cauã Felype Caetano Reis</h1>
+      <div class="title-role">
+        <span>Sócio de Tecnologia (CTO / Tech Lead)</span>
+        <span class="dot">•</span>
+        <span>Arquitetura Escalável, Mobile (Lojas), Segurança/LGPD &amp; Produto</span>
+      </div>
+      <div class="contact-bar">
+        <div class="contact-item">📍 Itaguaru / Anápolis — GO (Disponível para Goiânia)</div>
+        <div class="contact-item">📞 (62) 9 9452-1953</div>
+        <div class="contact-item">✉️ <a href="mailto:caua.reis.dev@gmail.com">caua.reis.dev@gmail.com</a></div>
+        <div class="contact-item">🔗 <a href="https://linkedin.com/in/cauafelypereis" target="_blank">linkedin.com/in/cauafelypereis</a></div>
+        <div class="contact-item">💻 <a href="https://github.com/cauacreis" target="_blank">github.com/cauacreis</a></div>
+        <div class="contact-item">🌐 <a href="https://gymflow-weld.vercel.app" target="_blank">Portfólio / Vercel</a></div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">Resumo Executivo &amp; Proposta de Valor</div>
+      <p class="summary">
+        Engenheiro de Software e Arquiteto Full-Stack &amp; Mobile (4º período na UniEVANGÉLICA, aulas noturnas — disponibilidade integral) com histórico comprovado de <strong>levar produtos do zero à produção real assumindo responsabilidade ponta a ponta</strong> (arquitetura, banco de dados, segurança/LGPD, custo de nuvem e operação 24/7). Arquiteto de sistema financeiro em produção com <strong>12 workers assíncronos, cache multicamada L1/L2, conformidade LGPD completa e 1.046 testes automatizados</strong> (<strong>Bot Trade CS / SKZ Trading</strong>); criador de app mobile publicado em APK de produção (<strong>Bodega do Vidigal</strong> — React Native / Expo EAS + módulo nativo Kotlin + OTA); autor de plataforma web em produção com <strong>Supabase PostgreSQL + RLS estrito</strong> (<strong>PersonSchool</strong>); e criador de produto conversacional pensado para <strong>público simples sem jargões técnicos</strong> (<strong>PersonalAgro</strong> — áudio, mapas Leaflet e controle rígido de custo de APIs). Líder técnico no <strong>OrenAI</strong> (artigo submetido à <strong>IEEE TSE</strong>), certificado em <strong>Scrum (SFC™)</strong> e <strong>Storytelling &amp; Comunicação Técnica</strong>, preparado para ser o dono da operação no lançamento em Goiânia, estruturar padrões de engenharia e escalar o time técnico conforme a tração do negócio.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-title">Pilares Técnicos e de Gestão para a Operação</div>
+      <div class="skills-block">
+        <div class="skill-row">
+          <span class="skill-label">Alta Escala, Cache &amp; Custos:</span>
+          <span class="skill-val">Arquitetura orientada a redução de custos de servidor e APIs — cache L1 (RAM) + L2 (SQL), queries indexadas em PostgreSQL/MySQL, workers assíncronos com rate limiting, fallback/failover entre provedores externos e proxies de mapas/dados geoespaciais</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Mobile, Web/PWA para Lojas:</span>
+          <span class="skill-val">React Native (Expo SDK 58 / <strong>EAS Build &amp; EAS Update OTA</strong>), Capacitor Android (ponte Web/PWA → app nativo), módulos nativos em Kotlin, câmera (<code>expo-camera</code>), geolocalização/mapas (<code>Leaflet</code> / IBGE 5.570 municípios) e pipelines para publicação Google Play &amp; App Store</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Segurança, LGPD &amp; Antifraude:</span>
+          <span class="skill-val"><strong>Fluxos completos de LGPD em produção</strong> (termo, consentimento, exportação/exclusão), <strong>Row-Level Security (RLS)</strong> no Supabase PostgreSQL por perfil (contratante/prestador), criptografia AES-128-CBC + HMAC-SHA256 / Ed25519, SHA-256 (<code>timingSafeEqual</code>), 2FA/TOTP, CSP/HSTS e travas antifraude financeiras</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">UX Simples &amp; Regras Complexas:</span>
+          <span class="skill-val">Experiência desenhando fluxos sem jargões técnicos para usuários de baixa familiaridade digital (PersonalAgro), alternância de perfis, upload validado por <strong>magic bytes</strong> e máquinas de estado multi-módulo</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Ownership &amp; Liderança Tech:</span>
+          <span class="skill-val">Operação 24/7 em VPS Linux (<code>PM2</code> watchdog, logs, saúde, CI/CD GitHub Actions, backups), liderança de time (Code Review, GitFlow, documentação IEEE TSE), <strong>Scrum (SFC™)</strong> e tradução de custos de nuvem/APIs em impacto de faturamento para sócios</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Experiência em Produção &amp; Projetos Comprovados</div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            Bot Trade CS / SKZ Trading — Operação 24/7 &amp; Cache L1/L2
+            <span class="item-badge">LGPD · Antifraude · 1.046 Testes</span>
+          </div>
+          <div class="item-date">Jul 2026 – Presente</div>
+        </div>
+        <div class="item-subtitle">Arquiteto de Software &amp; Dono Técnico da Operação | <a href="https://skztrading.com" target="_blank">skztrading.com</a></div>
+        <ul class="item-bullets">
+          <li><strong>Arquitetura Resiliente &amp; Baixo Custo em VPS:</strong> Operei 12 serviços concorrentes em Python (<code>asyncio</code>, <code>aiohttp</code>, <code>aiomysql</code>) gerenciados por PM2 (<code>ecosystem.config.js</code>) com watchdog de saúde, rate limiting por chave e <strong>cache em duas camadas (RAM L1 + MySQL L2)</strong> para evitar estouro de requisições e custos em APIs externas.</li>
+          <li><strong>LGPD, Segurança &amp; Travas Antifraude:</strong> Implementei <strong>fluxos completos de conformidade LGPD</strong> (termo, consentimento, exportação e remoção de dados), criptografia AES-128-CBC + HMAC-SHA256, assinatura Ed25519, 2FA/TOTP, proteção CSRF e travas financeiras anti-burla/breakeven — cobertos por <strong>1.046 testes automatizados (<code>pytest</code>)</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            Bodega do Vidigal &amp; GymFlow — Web/PWA → Mobile Nativo (EAS Build / Capacitor)
+            <span class="item-badge">React Native · Kotlin · Capacitor</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Arquiteto Mobile &amp; Full-Stack | Expo SDK 58 / TypeScript / Next.js · <a href="https://gymflow-weld.vercel.app" target="_blank">gymflow-weld.vercel.app</a></div>
+        <ul class="item-bullets">
+          <li><strong>Engenharia Mobile &amp; Entrega em Produção (Bodega do Vidigal):</strong> Desenvolvi app multiplataforma (React Native + TypeScript + módulo nativo Android em <strong>Kotlin</strong> + <code>expo-camera</code>) com <strong>build de produção gerado via EAS Build</strong>, atualizações instantâneas via <strong>EAS Update (OTA)</strong>, 46 testes automatizados (8 suítes Jest) e UX direta para operação sob pressão.</li>
+          <li><strong>Conversão Web/PWA para App &amp; Antifraude (GymFlow):</strong> Construí plataforma mobile-first em Next.js/TypeScript integrada a <strong>Capacitor</strong> para empacotamento em loja Android, incluindo trava antifraude em tempo real (QR rotativo criptografado em memória a cada 30s) e checkout Mercado Pago.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            PersonSchool — PostgreSQL RLS, Troca de Perfis, Upload Seguro &amp; Auditoria
+            <span class="item-badge">Supabase RLS · 34 APIs · 45 Testes Vitest</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Arquiteto &amp; Engenheiro Full-Stack | MVP em Produção na Vercel (Next.js 16 / Supabase)</div>
+        <ul class="item-bullets">
+          <li><strong>Controle de Acesso Rigoroso &amp; Perfis:</strong> Publiquei aplicação web (16 páginas, 34 rotas REST e <strong>12 tabelas PostgreSQL com Row-Level Security no Supabase</strong>) separando permissões por perfil, com validação estrita de uploads por <strong>magic bytes</strong>, tokens SHA-256 (<code>timingSafeEqual</code>), CSP/HSTS, scanner anti-vazamento de segredos e <strong>45 testes unitários (Vitest)</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            PersonalAgro ("Zé Agro") — UX Simples (Sem Jargão), Mapas &amp; Controle de Custos
+            <span class="item-badge">UX Popular · Leaflet · Failover 8 APIs</span>
+          </div>
+          <div class="item-date">2026</div>
+        </div>
+        <div class="item-subtitle">Criador &amp; Arquiteto | <a href="https://github.com/cauacreis/PersonalAgro" target="_blank">github.com/cauacreis/PersonalAgro</a> · NASA Space Apps Challenge</div>
+        <ul class="item-bullets">
+          <li><strong>UX Intuitiva Nível WhatsApp &amp; Mapas em Tempo Real:</strong> Projetei experiência zero-fricção voltada a trabalhadores rurais (com tradução de termos técnicos para linguagem popular), combinada a <strong>mapa web geoespacial interativo (<code>Express 5 + Leaflet</code>)</strong>, base de 5.570 municípios IBGE e proxy de camadas sem estourar cotas de APIs externas.</li>
+          <li><strong>Economia &amp; Failover em Produção:</strong> Estruturei fatiamento dinâmico de contexto e failover entre <strong>8 provedores de API</strong> com 5 suítes de testes automatizados para manter previsibilidade operacional e zero indisponibilidade.</li>
+        </ul>
+      </div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">
+            OrenAI — Liderança Técnica, Documentação &amp; Pesquisa Científica
+            <span class="item-badge">Tech Lead · IEEE TSE</span>
+          </div>
+          <div class="item-date">2025 – Presente</div>
+        </div>
+        <div class="item-subtitle">Líder Técnico &amp; Arquiteto de Software | <a href="https://github.com/cauacreis/OrenAI" target="_blank">github.com/cauacreis/OrenAI</a></div>
+        <ul class="item-bullets">
+          <li>Liderei arquitetura multi-agente Dockerizada e coautorizei artigo submetido à <em>IEEE Transactions on Software Engineering</em>, atuando diretamente na definição de padrões arquiteturais, modelagem de dados e comunicação técnica clara para tomada de decisão.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Formação, Liderança &amp; Comunicação de Negócios</div>
+      <div class="item-block">
+        <div class="item-header">
+          <div class="item-title">Bacharelado em Engenharia de Software — UniEVANGÉLICA (Anápolis, GO)</div>
+          <div class="item-date">Fev 2025 – Dez 2028 (Previsão)</div>
+        </div>
+        <ul class="item-bullets">
+          <li><strong>4º Período · Aulas noturnas (disponibilidade integral para Goiânia e remoto):</strong> Vice-Presidente do Diretório Acadêmico CodeUp; Diretor de Artes &amp; Cultura (gestão de equipes e eventos); Finalista Start Agro Innovation 2025; NASA Space Apps Challenge.</li>
+          <li><strong>Trilha Programador Desktop (SQL, C#, Java, POO, UML) — Instituto Mix (Out 2022 – Jun 2024).</strong></li>
+          <li><strong>Certificações &amp; Idiomas:</strong> <strong>Storytelling e Comunicação Técnica</strong> (UniEVANGÉLICA, 2025) · <strong>Scrum Fundamentals Certified (SFC™)</strong> (03/2026) · Português (Nativo) · Inglês (Avançado).</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
